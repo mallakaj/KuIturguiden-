@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Om os</title>
+    <link rel="stylesheet" href="kultur.css" />
+    <!-- icon liberary to show burger menu -->
+    <!-- taget udgangspunkt i w3 responsiv guide -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+  </head>
+  <body>
+    <!-- navigation top -->
+    <nav class="navbar" id="MyNavbar">
+      <!-- logo -->
+      <div class="logo">
+        <a href="index.html"><img src="logo.webp" alt="" /></a>
+      </div>
+
+      <!-- links -->
+      <ul class="nav-links">
+        <li><a href="index.html">Forside</a></li>
+        <li><a href="omos.html" class="active">Om os</a></li>
+        <li><a href="asien.html">Asien</a></li>
+        <li><a href="kontakter.html">Kontakter</a></li>
+      </ul>
+
+      <!--Form er indsat fra ChatGPT-->
+      <!-- søgefelt -->
+      <form id="searchForm">
+        <input type="text" id="searchInput" placeholder="Søg..." />
+      </form>
+
+      <!-- java til burgermenu -->
+      <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+        <i class="fa fa-bars"></i>
+      </a>
+    </nav>
+
+    <!-- ----------------------------------------------------------------------------------------------------------------------------- -->
+
+    <!-- om os siden -->
+    <section class="omos-side">
+      <section class="omos-intro">
+        <div class="omos-tekst">
+          <h1>Få en god tur, lær om landets kultur</h1>
+          <p>
+            Vi er tre elever, der har skabt denne hjemmeside som en del af et
+            skoleprojekt om kulturelle normer. Vi interesserer os alle for at
+            rejse og opleve nye lande, men vi har også fundet ud af, hvor
+            vigtigt det er at forstå de kulturelle forskelle, man møder, når man
+            rejser. Når man besøger andre lande, kan selv små forskelle i
+            adfærd, høflighed og traditioner have stor betydning for, hvordan
+            man bliver mødt af lokalbefolkningen. Derfor har vi lavet denne
+            hjemmeside for at gøre det nemmere og mere spændende at lære om
+            kulturelle normer – og for at hjælpe andre med at blive mere
+            bevidste rejsende.
+          </p>
+          <p>
+            Til vores projekt har vi taget udgangspunkt i Japan. Vi har valgt
+            Japan, fordi landet har en rig og anderledes kultur sammenlignet med
+            Danmark, og fordi der findes mange spændende normer og traditioner,
+            som man bør kende, inden man rejser dertil. På siden kan man finde
+            information om japanske kulturelle normer, læse mere om landet og
+            prøve en quiz, der tester ens viden. Vi håber, at hjemmesiden kan
+            gøre det både sjovere og lettere at forstå, hvordan man opfører sig
+            respektfuldt i andre kulturer – især når man rejser ud i verden.
+          </p>
+        </div>
+
+        <div class="omos-billede">
+          <img src="plakat.webp" alt="Japan" />
+        </div>
+      </section>
+
+      <!-- ----------------------------------------------------------------------------------------------------------------------------- -->
+      <!--Denne sektion har ChatGPT givet et udkast til, men vi har selv tilpasset det til vores design start-->
+      <section class="video-sektion">
+        <h2>SOME content</h2>
+        <div class="video-grid">
+          <div class="video-card">
+            <div class="video-wrapper">
+              <video controls src="jonas1comp.mp4"></video>
+            </div>
+
+            <div class="video-tekst">
+              <h3>Jonas i Japan</h3>
+            </div>
+          </div>
+
+          <div class="video-card">
+            <div class="video-wrapper">
+              <video controls src="video2comp.mp4"></video>
+            </div>
+
+            <div class="video-tekst">
+              <h3>Kulturelle normer</h3>
+            </div>
+          </div>
+        </div>
+
+        <section class="japanside">
+          <h2>Udforsk den japanske kultur</h2>
+          <p>
+            På vores side om Japan finder du flere informationer om deres kultur
+            og normer, tag en quiz og test din viden om de japanske normer.
+          </p>
+          <a href="japan.html" class="cta-btn">Japan</a>
+        </section>
+      </section>
+    </section>
+    <!--Denne sektion har ChatGPT givet et udkast til, men vi har selv tilpasset det til vores design slut-->
+
+    <!-- ----------------------------------------------------------------------------------------------------------------------------- -->
+    <!-- footer -->
+    <footer>
+      <!-- kontakter -->
+      <div class="footer-container">
+        <div class="footer-section">
+          <h3>Kontakter</h3>
+          <p>Email: support@kulturguide.dk</p>
+        </div>
+
+        <!-- socials -->
+        <div class="footer-section">
+          <h3>Følg os</h3>
+          <div class="socials">
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+            <a href="#">TikTok</a>
+          </div>
+        </div>
+
+        <!-- adresse -->
+        <div class="footer-section">
+          <h3>Adresse</h3>
+          <p>Kulturguide HQ</p>
+          <p>København K, Danmark</p>
+        </div>
+      </div>
+
+      <!-- copyright ting -->
+      <p class="footer-bottom">© 2026 Kulturguide</p>
+    </footer>
+
+    <script src="menu.js"></script>
+    <script src="search.js"></script>
+  </body>
+</html>

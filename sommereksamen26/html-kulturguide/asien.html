@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Asien</title>
+    <link rel="stylesheet" href="kultur.css" />
+    <!-- taget udgangspunkt i w3 responsiv guide -->
+    <!-- icon liberary to show burger menu -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+  </head>
+  <body>
+    <!-- navigation top -->
+    <nav class="navbar" id="MyNavbar">
+      <!-- logo -->
+      <div class="logo">
+        <a href="index.html"><img src="logo.webp" alt="" /></a>
+      </div>
+
+      <!-- links -->
+      <ul class="nav-links">
+        <li><a href="index.html">Forside</a></li>
+        <li><a href="omos.html">Om os</a></li>
+        <li><a href="asien.html" class="active">Asien</a></li>
+        <li><a href="kontakter.html">Kontakter</a></li>
+      </ul>
+
+      <!--Form er indsat fra ChatGPT-->
+      <!-- søgefelt -->
+      <form id="searchForm">
+        <input type="text" id="searchInput" placeholder="Søg..." />
+      </form>
+
+      <!-- java til burgermenu -->
+      <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+        <i class="fa fa-bars"></i>
+      </a>
+    </nav>
+
+    <!-- ----------------------------------------------------------------------------------------------------------------------------- -->
+
+    <div class="hero-om-asien">
+      <h1>Asien</h1>
+      <h2>Vælg et land du vil lære mere om</h2>
+
+      <!-- polaroid billeder lavet ud fra en youtube tutorial fra "Coding Artist" - "styling images as polaroids" -->
+      <div class="boxen">
+        <div class="hi">
+          <div class="polaroid">
+            <a class="japan" href="japan.html"
+              ><img src="japan-final.webp" alt="Japan" />
+              <p>Japan</p></a
+            >
+          </div>
+          <div class="polaroid">
+            <a class="kina" href=""
+              ><img src="kina.webp" alt="Japan" />
+              <p>Kina</p></a
+            >
+          </div>
+          <div class="polaroid">
+            <a class="thai" href=""
+              ><img src="thailand.webp" alt="Japan" />
+              <p>Thailand</p></a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="menu.js"></script>
+    <script src="search.js"></script>
+  </body>
+</html>

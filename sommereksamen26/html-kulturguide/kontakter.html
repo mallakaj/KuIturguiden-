@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kontakter</title>
+    <link rel="stylesheet" href="kultur.css" />
+    <!-- taget udgangspunkt i w3 responsiv guide -->
+    <!-- icon liberary to show burger menu -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+  </head>
+  <body>
+    <!-- navigation top -->
+    <nav class="navbar" id="MyNavbar">
+      <!-- logo -->
+      <div class="logo">
+        <a href="index.html"><img src="logo.webp" alt="" /></a>
+      </div>
+
+      <!-- links -->
+      <ul class="nav-links">
+        <li><a href="index.html">Forside</a></li>
+        <li><a href="omos.html">Om os</a></li>
+        <li><a href="asien.html">Asien</a></li>
+        <li><a href="kontakter.html" class="active">Kontakter</a></li>
+      </ul>
+
+      <!--Form er indsat fra ChatGPT-->
+      <!-- søgefelt -->
+      <form id="searchForm">
+        <input type="text" id="searchInput" placeholder="Søg..." />
+      </form>
+
+      <!-- java til burgermenu -->
+      <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+        <i class="fa fa-bars"></i>
+      </a>
+    </nav>
+
+    <!--Dette er fra en tutorial på YouTube: "Awesome contact form using HTML & CSS & JavaScript" fra kanalen, True Coder start-->
+    <div class="container">
+      <div class="form">
+        <div class="kontakt-info">
+          <img src="" alt="Logo" class="kontakt-billede" />
+        </div>
+
+        <div class="kontaktform">
+          <form action="index.html">
+            <h3 class="titel">Kontakt os</h3>
+            <div class="input-container">
+              <input type="text" name="navn" class="input" />
+              <label for="">Navn</label>
+              <span>Navn</span>
+            </div>
+            <div class="input-container">
+              <input type="email" name="email" class="input" />
+              <label for="">Email</label>
+              <span>Email</span>
+            </div>
+            <div class="input-container">
+              <input type="tel" name="telefon" class="input" />
+              <label for="">Telefon</label>
+              <span>Telefon</span>
+            </div>
+            <div class="input-container textarea focus">
+              <textarea name="Besked" class="input"></textarea>
+              <label for="">Besked</label>
+              <span>Besked</span>
+            </div>
+            <input type="submit" value="Send" class="knap" />
+          </form>
+        </div>
+      </div>
+    </div>
+    <!--Dette er fra en tutorial på YouTube: "Awesome contact form using HTML & CSS & JavaScript" fra kanalen, True Coder slut-->
+
+    <!-- ----------------------------------------------------------------------------------------------------------------------------- -->
+    <!-- footer -->
+    <footer>
+      <!-- kontakter -->
+      <div class="footer-container">
+        <div class="footer-section">
+          <h3>Kontakter</h3>
+          <p>Email: support@kulturguide.dk</p>
+        </div>
+
+        <!-- socials -->
+        <div class="footer-section">
+          <h3>Følg os</h3>
+          <div class="socials">
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+            <a href="#">TikTok</a>
+          </div>
+        </div>
+
+        <!-- adresse -->
+        <div class="footer-section">
+          <h3>Adresse</h3>
+          <p>Kulturguide HQ</p>
+          <p>København K, Danmark</p>
+        </div>
+      </div>
+
+      <!-- copyright ting -->
+      <p class="footer-bottom">© 2026 Kulturguide</p>
+    </footer>
+
+    <script src="menu.js"></script>
+    <script src="kontakt.js"></script>
+    <script src="search.js"></script>
+  </body>
+</html>
